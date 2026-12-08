@@ -7,7 +7,8 @@ Official technical datasheet repository of **[Guangdong Lianyunda Electronics Co
 - **Quality Assurance:** 100% hipot test · 100% ATE · 4-hour full-load burn-in · MES lot traceability
 - **Global Certifications:** UL, cUL, ETL, FCC, CE (LVD/EMC), UKCA, GS (TÜV), CB, PSE, KC, SAA/RCM, CCC/CQC, RoHS, IEC 60601-1 (2×MOPP)
 - **OEM / Private Label:** 500 pcs MOQ · Custom DC connectors, cords & labels · 48h evaluation samples
-- **Engineering & Quotes:** [Request OEM Quote](https://lydadapters.com/contact) | `hello@lydadapters.com`
+- **Engineering & Quotes:** [Request OEM Quote](https://lydadapters.com/contact) | `hello@lydadapters.com` | [WhatsApp 1-on-1](https://wa.me/8614774968599)
+- **Quick 1-Page Summary:** **[Download LYD Ready-Certified Power Supply Line Card (PDF)](./datasheets/LYD-Ready-Certified-Line-Card.pdf)** — all 15 ready-certified UL/CE/IEC 60601-1 platforms (zero new certification fee)
 
 ---
 
